@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Community Legal Information Directory</title>
+  <link rel="stylesheet" href="cssstyle.css">
+</head>
+<body>
+
+  <div class="header">
+    <h2>Community Legal Information Directory</h2>
+    <p>Verified Legal-Aid &amp; Public Civic Support Services (Team Code X Fusion)</p>
+  </div>
+
+  <div class="container">
+    <!-- Legal Disclaimer -->
+    <div class="disclaimer">
+      <b>Legal Disclaimer:</b> This directory is for general civic awareness only and does not constitute formal legal advice.
+    </div>
+
+    <!-- Search and Category Filter -->
+    <div class="filter-bar">
+      <input type="text" id="search" placeholder="Search by organization or location..." onkeyup="showData()">
+      <select id="category" onchange="showData()">
+        <option value="All">All Categories</option>
+        <option value="General Legal Aid">General Legal Aid</option>
+        <option value="Consumer Rights">Consumer Rights</option>
+        <option value="Women Support">Women Support</option>
+        <option value="Labor & Wages">Labor & Wages</option>
+      </select>
+    </div>
+
+    <!-- Resource List -->
+    <div id="list"></div>
+
+    <!-- Add / Update Workflow Form -->
+    <div class="form-box">
+      <h3>Add or Update a Resource</h3>
+      <input type="hidden" id="editIndex" value="-1">
+      <input type="text" id="name" placeholder="Organization Name" required>
+      <select id="catInput">
+        <option value="General Legal Aid">General Legal Aid</option>
+        <option value="Consumer Rights">Consumer Rights</option>
+        <option value="Women Support">Women Support</option>
+        <option value="Labor & Wages">Labor & Wages</option>
+      </select>
+      <input type="text" id="eligibility" placeholder="Eligibility Notes (e.g., Free for low-income citizens)" required>
+      <input type="text" id="location" placeholder="Office Location / Address" required>
+      <input type="text" id="contact" placeholder="Contact Details (Helpline / Email)" required>
+      <button class="btn-submit" onclick="saveResource()">Submit Resource</button>
+    </div>
+  </div>
+
+  <script src="javascript.js"></script>
+</body>
+</html>
